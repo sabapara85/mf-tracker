@@ -1,0 +1,7 @@
+flask==3.0.3
+mftool==3.3
+apscheduler==3.10.4
+requests==2.31.0
+gunicorn==22.0.0
+gspread==6.1.2
+google-auth==2.29.0
